@@ -1,11 +1,14 @@
-# ABC
-Technical task for ABC Bank. A Kotlin Android app for browsing tourist attractions across 15 cities, with up to 12 attractions per city.
+# City App
+
+A personal Kotlin Android project for exploring tourist attractions across 15 cities, with up to 12 attractions per city.
 
 ## Features
-- **City carousel** — swipe left or right to switch between 15 cities with page indicators; the attractions list updates instantly
-- **Scrollable list** — the whole page scrolls together with the list; the search bar pins to the top once it reaches the screen edge
-- **Search** — filters attractions in real time by title, description, and category
-- **Statistics** — FAB opens a bottom sheet with the total attraction count for the current city and the top 3 most frequent characters across all visible attraction text
+
+- **City carousel** - Swipe to switch cities and update the attraction list. Page indicators show the current city.
+- **Scrollable list** - Browse city content and attractions in one scrollable view. The search bar stays visible once it reaches the top.
+- **Search** - Filter attractions by title, description, or category as you type.
+- **Statistics** - Open a bottom sheet to see the city's total attraction count and the three most frequent characters in the visible attraction text.
 
 ## Stack
-Kotlin · MVVM · No third-party libraries · ViewPager2 · RecyclerView · BottomSheetDialogFragment · LiveData · View Binding
+
+Kotlin, MVVM, ViewPager2, RecyclerView, BottomSheetDialogFragment, LiveData, and View Binding. No third-party libraries.
